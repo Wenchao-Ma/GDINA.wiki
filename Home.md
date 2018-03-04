@@ -1,6 +1,6 @@
-##Workshops
+# UPCOMING WORKSHOPS
 
-* **NCME training session on April 12, 2018 ([Link](https://www.ncme.org/NCME))**
+##NCME training session on April 12, 2018 ([Link](https://www.ncme.org/NCME)) 
 
 **NCME training session on April 26, 2017 **
 * Workshop at the Brazil Congress of Item Response Theory November 30-December 1, 2016 ([Link](http://abave.com.br/vconbratri/programa/))
